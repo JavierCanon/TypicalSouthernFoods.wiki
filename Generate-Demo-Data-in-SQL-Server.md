@@ -5,6 +5,7 @@ SELECT
     ,CAST(RAND(CHECKSUM(NEWID())) * 8 as INT) + 1 Recipe_ID
 FROM Invoices
 )
+INSERT INTO invoices_det(ID_INVOICE, RECIPE_NAME, PRICE)
 SELECT
      Invoices_ID
     ,NAME
